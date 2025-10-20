@@ -21,7 +21,7 @@ import * as logger from "firebase-functions/logger";
 exports.helloWorldFBGH = onRequest({
   preserveExternalChanges: true,
   concurrency: 5,
-  timeoutSeconds: 30,
+  timeoutSeconds: 40,
   memory: "1GiB",
   region: "us-east1",
   minInstances: 0,

@@ -17,3 +17,18 @@ import * as logger from "firebase-functions/logger";
 //   logger.info("Hello logs!", {structuredData: true});
 //   response.send("Hello from Firebase!");
 // });
+
+exports.helloWorldFBGH = onRequest({
+  preserveExternalChanges: true,
+  concurrency: 5,
+  timeoutSeconds: 30,
+  memory: "1GiB",
+  region: "us-east1",
+  minInstances: 0,
+  maxInstances: 10,
+  invoker: "public",
+  serviceAccount: "crjob-vpcsc@dennysp-dev.iam.gserviceaccount.com",
+}, (request, response) => {
+  logger.info("Hello logs!", {structuredData: true});
+  response.send("Hello from Firebase!!");
+});
